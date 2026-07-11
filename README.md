@@ -1,8 +1,4 @@
-# StockWatch — Phase 1 React Learning Project
-
-A stock market watchlist app built to teach core React concepts.
-
-## What this teaches
+# StockWatch Project
 
 | File | Concept |
 |------|---------|
